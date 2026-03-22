@@ -1,5 +1,6 @@
 <h1 align="center">Ola 👋, Eu sou Victor Barros Roma</h1>
-<h3 align="center">Sou um desenvolvedor front-end iniciante mas pretendo aprender sobre back-end</h3>
+<h3 align="center">Sou um desenvolvedor front-end iniciante</h3>
+<p> Atualmente sou aluno na Cesar School localizada em Recife Pernambuco, gosto bastante do desenvolvimento em front-end mas procuro entender sobre back-end para me tornar um desenvolvedor full stack </p> 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
